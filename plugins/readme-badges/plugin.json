@@ -1,7 +1,7 @@
 {
   "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
   "name": "readme-badges",
-  "version": "0.8.0",
+  "version": "0.9.0",
   "description": "Standard README badges: what to include, Shields.io URLs, order, wording, colors and links, and which badges to delete.",
   "author": {
     "name": "ShanireZ",

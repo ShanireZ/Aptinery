@@ -1,8 +1,8 @@
 {
   "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
   "name": "design-taste-frontend",
-  "version": "0.8.0",
-  "description": "tasteskill 2.5.0 from Leonxlnx: a page system and art direction for professional company websites, with real product UI, vetted photographs, brand icons and real-browser consistency checks.",
+  "version": "0.9.0",
+  "description": "tasteskill 2.5.1 from Leonxlnx: a page system and art direction for professional company websites, with real product UI, vetted photographs, brand icons, copy rules and real-browser finish gate.",
   "author": {
     "name": "Leonxlnx",
     "url": "https://github.com/Leonxlnx"

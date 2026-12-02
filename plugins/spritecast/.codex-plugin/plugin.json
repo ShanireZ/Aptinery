@@ -1,0 +1,41 @@
+{
+  "name": "spritecast",
+  "version": "0.9.0",
+  "description": "Generate 2D game sprites at true size and exact camera angle in your art style from 3D guides: props, standing figures, 8-direction walking characters, seated characters, pixel art, creatures and effects.",
+  "author": {
+    "name": "Sunghwan Baek",
+    "url": "https://github.com/Sunghwan0112"
+  },
+  "homepage": "https://github.com/ShanireZ/Aptinery",
+  "repository": "https://github.com/ShanireZ/Aptinery",
+  "license": "MIT",
+  "keywords": [
+    "agent-skills",
+    "gamedev",
+    "sprites",
+    "isometric",
+    "pixel-art",
+    "game-assets"
+  ],
+  "skills": "./skills/",
+  "interface": {
+    "displayName": "SpriteCast",
+    "shortDescription": "3D-guided 2D game sprites at exact camera angle",
+    "longDescription": "Generate 2D game sprites at real size and exact camera angle in your art style from 3D guides: isometric and top-down props, standing NPCs, 8-direction walking characters, seated characters, side-scrolling creatures, pixel art, ground tiles and effects, with exports for Godot, Unity, Phaser and Aseprite. Requires Python 3.9+, Playwright/Chromium and your own OpenAI API key (and optional Tripo or Meshy key for 3D character models).",
+    "developerName": "Sunghwan Baek",
+    "category": "Design",
+    "capabilities": [
+      "Interactive",
+      "Read",
+      "Write"
+    ],
+    "websiteURL": "https://github.com/ShanireZ/Aptinery",
+    "defaultPrompt": [
+      "Create an isometric prop sprite at true scale with its shadow.",
+      "Generate an 8-direction walking sprite sheet for this character.",
+      "Draw a seated version of this character on my chair sprite."
+    ],
+    "brandColor": "#0EA5E9",
+    "screenshots": []
+  }
+}

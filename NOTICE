@@ -12,7 +12,7 @@ copied.
 
 This distribution includes material copied from:
 https://github.com/anthropics/k12-teacher-skills
-upstream commit 31fd6dbb0c07cb50bb3ce7f62a4135a393bd0e8c
+upstream commit 09c5416dd7e27804383c5b655fd02d6b51b08f8d
 
 The following upstream notice is preserved verbatim:
 
@@ -27,20 +27,20 @@ directories contain the applicable LICENSE and reference NOTICE files.
 
 This distribution also includes material copied from:
 https://github.com/emilkowalski/skills
-upstream commit c8a79627b59d72d764d6ab6f2c87c09a48169833
+upstream commit cdc447ac47ade70daa931b5134a56f9ba0b26e95
 
 Copyright (c) 2026 Emil Kowalski
 
-The 17 imported design and engineering skills remain licensed under the MIT
+The 20 imported design and engineering skills remain licensed under the MIT
 License. The `emil-skills` plugin root and each skill directory contain the
 applicable LICENSE.
 
-For cross-client compatibility, the primary copies of `pick-ui-library`,
-`prototype`, and `review-animations` translate Claude's
+For cross-client compatibility, the primary copies of `ask-emil`, `learn-taste`,
+`pick-ui-library`, `prototype`, and `review-animations` translate Claude's
 `disable-model-invocation: true` frontmatter into Codex's
-`agents/openai.yaml` invocation policy; `review-animations` also adds the same
-explicit-only boundary to its description. Their Markdown bodies are otherwise
-unchanged. Exact upstream copies of all 17 skills are retained under
+`agents/openai.yaml` invocation policy and append the same explicit-only
+boundary sentence to their descriptions. Their Markdown bodies are otherwise
+unchanged. Exact upstream copies of all 20 skills are retained under
 `.claude-plugins/emil-skills/` and are the sources used by the Claude
 marketplace.
 
@@ -151,9 +151,12 @@ It does not claim that the whole current Punk import is verbatim upstream.
 
 This distribution also includes material copied from:
 https://github.com/feitangyuan/onetake
-upstream commit abb6d17279cdc749e27e99aa534a062d8fd01ced
+upstream commit 4e024be4c6c696b260f39a35aee6bd56d303b679
 
-Previous import pin (superseded by the 2026-11-06 refresh):
+Previous import pin (superseded by the 2026-12-02 refresh):
+abb6d17279cdc749e27e99aa534a062d8fd01ced
+
+Earlier import pin (superseded by the 2026-11-06 refresh):
 013a61ac8d98883c73733f59c06e49e9ba444f14
 
 Required Notice: Copyright (c) 2026 Patrick. onetake is free for noncommercial use only.
@@ -181,7 +184,7 @@ in place; no additional runtime or license adaptations are made.
 
 This distribution also includes material copied from:
 https://github.com/Leonxlnx/taste-skill
-upstream commit 9b4bf937a1f69348126959c15d2f99a73e65699b (tasteskill 2.5.0)
+upstream commit 952435f63acece7d2fcb4b4d3c1786c1c43603e0 (tasteskill 2.5.1)
 
 Copyright (c) 2026 Leonxlnx
 
@@ -354,3 +357,79 @@ and whitespace rules in `.gitattributes`; the only differences from upstream
 are the documented local additions and the `review-animations` invocation
 adaptation. `git diff --check`, JSON manifest parsing, YAML metadata parsing,
 skill name/path checks and version synchronization were also run.
+
+This distribution also includes material copied from:
+https://github.com/lemomo-ai/lemo-opuscar
+upstream commit 439b98af08b04400f8fd8a8dd19cd773c0c96532
+
+Lemo-Opuscar by Lemomo (LemoLab)
+Copyright (c) 2026 SecondFirst Pty Ltd, trading as LemoLab
+
+Aptinery imports only upstream `plugin/skills/lemo-opuscar/` (`SKILL.md` and
+`scripts/setup.sh`) verbatim, together with upstream `LICENSE`,
+`LICENSES/MIT.txt` and `LICENSES/CC-BY-NC-4.0.txt` at both plugin and skill
+roots. Client manifests and matching NOTICE files are added locally. Per
+upstream `LICENSE`, code (`scripts/setup.sh`) is licensed under the MIT
+License, and docs (`SKILL.md`) are licensed under Creative Commons
+Attribution-NonCommercial 4.0 International (CC BY-NC 4.0,
+https://creativecommons.org/licenses/by-nc/4.0/) with the Additional Permission
+for the Docs allowing film production (including commercial and client films).
+Commercial use of the docs beyond that permission requires a separate
+commercial license from LemoLab. The full upstream style library (99 styles,
+guides, core tools and optional demo sources) is not bundled here and is
+sparse-cloned on demand by `scripts/setup.sh`.
+
+This distribution also includes material copied from:
+https://github.com/Sunghwan0112/spritecast
+upstream commit c8b46742dcaa4df0b61d95865f0775ce0222f95b (0.35.0)
+
+Copyright (c) 2026 Sunghwan Baek
+
+The imported `skills/spritecast/` tree (633 files) and Claude Code session
+hook (`hooks/hooks.json` and `hooks/keys.sh`) are verbatim from the pinned
+upstream commit and remain licensed under the MIT License, with upstream
+`LICENSE` and matching NOTICE files at both plugin and skill roots. Client
+manifests are added locally (`.claude-plugin/plugin.json` preserves upstream
+`userConfig` for `hooks/keys.sh`); upstream READMEs, `CHANGELOG.md`, `docs/`,
+`examples/` and `.github/` are not imported. Bundled third-party assets retain
+their own licenses and notice files: `scripts/vendor/three/` (three.js, MIT),
+`effects/pvfx/` (PVFX Foundry 1.0.0 by Pixel VFX Studio, CC0-1.0),
+`effects/smooth/` (Kenney Particle Pack, CC0-1.0), `motions/quaternius/`
+(Quaternius Universal Animation Library 1 & 2 Standard, CC0-1.0), and
+`motions/robotexpressive/` (RobotExpressive by Tomas Laulhe / Don McCurdy,
+CC0-1.0).
+
+On 2026-12-02, four upstream pins were advanced and two new plugins
+(`lemo-opuscar` and `spritecast`) were imported. Punk
+(15b816cea5dcc7a3b028561d34604246369939b0), Elaya
+(456d9e0d3e2d84c748bb143c6ca3d90c45e16213) and Brave
+(62793e0c49ed2fc7c8f0c99a8ab8898abdf32a1d) did not change upstream.
+
+K-12's pin moved to 09c5416dd7e27804383c5b655fd02d6b51b08f8d (one commit
+adding the optional Quizlet MCP connector to `.mcp.json` and bumping its
+plugin manifest); the four imported skill trees did not change upstream, and
+optional `.mcp.json` remains excluded.
+
+Emil's pin moved to cdc447ac47ade70daa931b5134a56f9ba0b26e95 (11 commits),
+updating existing skills and adding three new skills (`ask-emil`, `gestures`
+and `learn-taste`) for 20 skills total. `.claude-plugins/emil-skills/` holds
+all 20 upstream skill trees (29 files) byte-identical to upstream, preserving
+`disable-model-invocation: true` on `ask-emil`, `learn-taste`,
+`pick-ui-library`, `prototype` and `review-animations`. The primary copies
+under `plugins/emil-skills/skills/` apply the documented explicit-invocation
+frontmatter adaptation and `agents/openai.yaml` policy to all five explicit-only
+skills and carry MIT `LICENSE` copies in each skill directory.
+
+OneTake's pin moved to 4e024be4c6c696b260f39a35aee6bd56d303b679 (one commit
+converting and tagging rendered MP4 streams as BT.709 in `scripts/render.py`
+and `references/composition.md`); all existing packaging, whitespace and
+media-exclusion adaptations remain in place.
+
+taste-skill moved from 2.5.0 (9b4bf93) to 2.5.1
+(952435f63acece7d2fcb4b4d3c1786c1c43603e0, nine commits), adding the finish
+gate (`scripts/gate.mjs`, `references/gate.md`, and Claude Code `Stop` hook in
+`SKILL.md` frontmatter), copy-linting and copy references, trade palettes
+(`library/palettes.json`), `photo-chapters`, and updated consistency/layout
+checks. All 1,631 upstream `skills/taste-skill/` files are byte-identical at
+the new pin under `plugins/design-taste-frontend/skills/design-taste-frontend/`,
+with local MIT `LICENSE` copies and client manifests preserved.

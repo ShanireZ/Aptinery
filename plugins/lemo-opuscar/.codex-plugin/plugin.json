@@ -1,0 +1,41 @@
+{
+  "name": "lemo-opuscar",
+  "version": "0.9.0",
+  "description": "Direct and produce short films made entirely in code in one of Lemo-Opuscar's 99 film styles, or build your own style. Code is MIT; docs are CC BY-NC 4.0 with an additional film-production permission.",
+  "author": {
+    "name": "Lemomo (LemoLab)",
+    "url": "https://github.com/lemomo-ai"
+  },
+  "homepage": "https://github.com/ShanireZ/Aptinery",
+  "repository": "https://github.com/ShanireZ/Aptinery",
+  "license": "MIT AND CC-BY-NC-4.0",
+  "keywords": [
+    "agent-skills",
+    "video",
+    "film",
+    "motion",
+    "animation",
+    "creative-coding"
+  ],
+  "skills": "./skills/",
+  "interface": {
+    "displayName": "Lemo-Opuscar",
+    "shortDescription": "Direct code-rendered short films in 99 styles",
+    "longDescription": "Direct and produce short films made entirely in code in one of the 99 styles in the Lemo-Opuscar library, adapt a style, or create your own. On first run, scripts/setup.sh sparse-clones the upstream library into ~/lemo-opuscar and installs Node.js, headless browser and Python dependencies on demand. Requires Node.js, FFmpeg and Python. Code is MIT; docs are CC BY-NC 4.0 with an additional film-production permission.",
+    "developerName": "Lemomo (LemoLab)",
+    "category": "Design",
+    "capabilities": [
+      "Interactive",
+      "Read",
+      "Write"
+    ],
+    "websiteURL": "https://github.com/ShanireZ/Aptinery",
+    "defaultPrompt": [
+      "Make a short code-rendered film in one of the Lemo-Opuscar styles.",
+      "Help me pick a Lemo-Opuscar film style for this topic.",
+      "List the available Lemo-Opuscar film styles."
+    ],
+    "brandColor": "#E11D48",
+    "screenshots": []
+  }
+}

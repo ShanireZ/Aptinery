@@ -19,12 +19,13 @@ proposed changes. Keep changes scoped to the requested skill or packaging task.
   `.claude-plugins/emil-skills/.claude-plugin/plugin.json` adapter, and
   `.claude-plugin/marketplace.json`. Keep names, versions, source paths and
   skill entry points synchronized across these manifests.
-- `pick-ui-library`, `prototype` and `review-animations` require
-  `policy.allow_implicit_invocation: false` in `agents/openai.yaml`. Preserve
-  their upstream Markdown bodies and documented frontmatter adaptations,
-  including the explicit-only sentence in the review description.
+- `ask-emil`, `learn-taste`, `pick-ui-library`, `prototype` and
+  `review-animations` require `policy.allow_implicit_invocation: false` in
+  `agents/openai.yaml`. Preserve their upstream Markdown bodies and documented
+  frontmatter adaptations, including the explicit-only sentence in each
+  description.
 - `.claude-plugins/emil-skills/skills/` holds all Emil skills byte-identical to
-  the pinned source trees, so those three keep upstream
+  the pinned source trees, so those five keep upstream
   `disable-model-invocation: true`. The Claude marketplace must point to this
   mirror, and its skill set must match `plugins/emil-skills/skills/`.
 
@@ -39,7 +40,7 @@ Do not infer redistribution permission from a manifest or the repository GPL.
   needs a prominent modification notice and a NOTICE update. Optional upstream
   `.mcp.json` configuration is excluded; preserve the connector-free fallback.
 - Emil Kowalski's skills retain MIT license copies at the plugin root and in each
-  skill directory, and original frontmatter except for the three documented
+  skill directory, and original frontmatter except for the five documented
   invocation adaptations.
 - `landing-page-design` and the `brave-search` skills are verbatim MIT imports:
   each SKILL.md is byte-identical to the pinned upstream, with LICENSE copies at
@@ -60,6 +61,18 @@ Do not infer redistribution permission from a manifest or the repository GPL.
   eight whitespace transformations. Runtime libraries, scripts, references,
   templates, fonts, gallery and case README files are included; large example
   films and promotional media remain upstream.
+- `lemo-opuscar` is a verbatim import of upstream `plugin/skills/lemo-opuscar/`
+  (`SKILL.md` and `scripts/setup.sh`), with upstream `LICENSE`,
+  `LICENSES/MIT.txt`, `LICENSES/CC-BY-NC-4.0.txt`, client manifests and NOTICE
+  files at plugin and skill roots. Code is MIT; docs are CC BY-NC 4.0 with the
+  upstream additional permission for film production. Do not bundle the full
+  upstream style library here; `scripts/setup.sh` sparse-clones it on demand.
+- `spritecast` is a verbatim MIT import of upstream `skills/spritecast/` and
+  `hooks/`, with upstream `LICENSE`, client manifests and NOTICE files added at
+  plugin and skill roots. Upstream READMEs, `CHANGELOG.md`, `docs/`, `examples/`
+  and `.github/` are excluded. Bundled third-party assets (`three.js`, PVFX
+  Foundry, Kenney Particle Pack, Quaternius, RobotExpressive) retain their own
+  MIT and CC0-1.0 licenses and notice files.
 - `punk-cover` retains its existing selected content and 34 style directories.
   `../../styles/{style-id}` is a live dependency. Its Taiwan Traditional Chinese
   localization and documented cover adaptations are not a verbatim upstream

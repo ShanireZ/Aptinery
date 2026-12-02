@@ -7,3 +7,14 @@ plugins/k12-teacher-skills/skills/** whitespace=-trailing-space,-blank-at-eof
 # Vendored verbatim from emilkowalski/skills; this upstream file ends with a blank line.
 plugins/emil-skills/skills/write-swift/SKILL.md whitespace=-blank-at-eof
 .claude-plugins/emil-skills/skills/write-swift/SKILL.md whitespace=-blank-at-eof
+
+# Vendored verbatim from lemomo-ai/lemo-opuscar; upstream CC-BY-NC-4.0 text ends with a blank line.
+plugins/lemo-opuscar/LICENSES/CC-BY-NC-4.0.txt whitespace=-blank-at-eof
+plugins/lemo-opuscar/skills/lemo-opuscar/LICENSES/CC-BY-NC-4.0.txt whitespace=-blank-at-eof
+
+# Vendored verbatim from Sunghwan0112/spritecast; preserve upstream line endings and whitespace.
+plugins/spritecast/skills/spritecast/effects/smooth/License-Kenney.txt -text -whitespace
+plugins/spritecast/skills/spritecast/motions/quaternius/License.txt -text -whitespace
+plugins/spritecast/skills/spritecast/reference/pixel.md whitespace=-blank-at-eof
+plugins/spritecast/skills/spritecast/reference/tips.md whitespace=-blank-at-eof
+plugins/spritecast/skills/spritecast/scripts/vendor/three/three.module.js whitespace=-space-before-tab

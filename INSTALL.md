@@ -23,9 +23,11 @@ claude plugin marketplace add ShanireZ/Aptinery
 claude plugin install emil-skills@aptinery
 ```
 
-`pick-ui-library`, `prototype` and `review-animations` retain their upstream
-explicit invocation contract. Invoke them with `/emil-skills:pick-ui-library`,
-`/emil-skills:prototype` and `/emil-skills:review-animations`, respectively.
+`ask-emil`, `learn-taste`, `pick-ui-library`, `prototype` and
+`review-animations` retain their upstream explicit invocation contract. Invoke
+them with `/emil-skills:ask-emil`, `/emil-skills:learn-taste`,
+`/emil-skills:pick-ui-library`, `/emil-skills:prototype` and
+`/emil-skills:review-animations`, respectively.
 
 ## Codex / ChatGPT marketplace
 
@@ -34,8 +36,9 @@ codex plugin marketplace add ShanireZ/Aptinery
 codex plugin add emil-skills@aptinery
 ```
 
-The same three skills disable implicit invocation through `agents/openai.yaml`.
-Invoke them explicitly with `$pick-ui-library`, `$prototype` and `$review-animations`.
+The same five skills disable implicit invocation through `agents/openai.yaml`.
+Invoke them explicitly with `$ask-emil`, `$learn-taste`, `$pick-ui-library`,
+`$prototype` and `$review-animations`.
 
 ## GitHub Copilot CLI marketplace
 
@@ -60,7 +63,8 @@ Emil Kowalski skill was also its own plugin: `emil-design-eng`,
 `apple-design`, `write-swift`, `break-ui`, `mobile-native`, `pick-ui-library`,
 `prototype` and `ask-sonner`. Those plugin IDs no longer exist. Remove them and
 install `k12-teacher-skills` or `emil-skills`, which contain all of these skills
-(`emil-skills` also adds `remove-animations`, and 0.7.0 adds `choreograph`).
+(`emil-skills` also adds `remove-animations`, 0.7.0 adds `choreograph`, and
+0.9.0 adds `ask-emil`, `gestures` and `learn-taste`).
 Installing through the skills CLI by skill name is unaffected.
 
 `punk-avatar` left the distribution in 0.4.0, and Aptinery no longer updates
@@ -82,17 +86,18 @@ and `unidic-lite`. Usage remains in the skill and its references.
 
 The package includes runtime libraries, scripts, templates, fonts and their
 licenses, the gallery and case breakdowns. Large example films and promotional
-assets remain at the [pinned upstream](https://github.com/feitangyuan/onetake/tree/abb6d17279cdc749e27e99aa534a062d8fd01ced/cases).
+assets remain at the [pinned upstream](https://github.com/feitangyuan/onetake/tree/4e024be4c6c696b260f39a35aee6bd56d303b679/cases).
 Films and historical working files mentioned in a case breakdown are upstream
 case information, and are not necessarily included in this package.
 
 ## design-taste-frontend runtime requirements
 
-tasteskill 2.5.0 requires Node.js 22 or later and an installed Chrome, Edge or
+tasteskill 2.5.1 requires Node.js 22 or later and an installed Chrome, Edge or
 Chromium browser; an existing `CHROME_PATH` selects a nonstandard browser
 location. The scripts drive the browser over the DevTools protocol and install
 nothing, and `ffmpeg` enables the photograph crops and WebP conversion. Pages
-load their fonts from Google Fonts at run time.
+load their fonts from Google Fonts at run time. In Claude Code, the skill's
+frontmatter registers a `Stop` hook running `scripts/gate.mjs` as a finish gate.
 
 The skill ships its assets: a starter page, the system CSS and JS, and the
 layout, effect, component, diagram, photograph, icon, moment, scene and
@@ -119,3 +124,35 @@ Brave. The `bx` skill also uses the `bx` command-line tool. This package does no
 install it; the skill's own text gives the upstream install command, which pipes
 a downloaded script to `sh`. Upstream's `search` alias of `bx`, its ClawHub
 variant and its setup guide are not included.
+
+## lemo-opuscar runtime requirements
+
+`lemo-opuscar` packages only the upstream skill entry point (`SKILL.md` and
+`scripts/setup.sh`). On first run, `sh scripts/setup.sh` sparse-clones the
+upstream library (`lemomo-ai/lemo-opuscar`) into `~/lemo-opuscar` (or uses an
+existing clone in the current directory). `sh scripts/setup.sh deps` installs
+the core Node.js packages, headless browser and Python core tier into the
+library; optional `deps voice` and `deps music` tiers add TTS/speech-check and
+music synthesis when a film needs them.
+
+System tools required on the host: `git`, `sh`, Node.js, FFmpeg and Python 3.
+Styles marked `✦` also require an image generator provided by the user. Code is
+MIT; docs are CC BY-NC 4.0 with an additional film-production permission (see
+`plugins/lemo-opuscar/LICENSE`).
+
+## spritecast runtime requirements
+
+`spritecast` requires Python 3.9+, a Chromium-based browser (Chrome, Edge or
+Playwright's Chromium via `doctor.py --fix --browser`) and an OpenAI API key
+(`OPENAI_API_KEY`) for image generation. Walking characters and animals with
+custom 3D models additionally require a Tripo API key (`TRIPO_API_KEY`) or
+optional Meshy API key (`MESHY_API_KEY`); props from blocks, standing figures
+and 2D mannequin-guided creatures do not require Tripo/Meshy.
+
+Run `python3 scripts/doctor.py` to check local dependencies (`--fix` creates a
+venv under `~/.cache/spritecast/`, and `--characters` downloads the local
+cut-out model). Every paid API step prints its estimated cost and waits for
+confirmation before running with `--yes`. In Claude Code, plugin settings
+(`userConfig`) and the bundled `hooks/keys.sh` `SessionStart` hook pass API keys
+from the OS credential store to scripts; in other clients, set the environment
+variables directly.

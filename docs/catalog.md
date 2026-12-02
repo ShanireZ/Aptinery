@@ -26,7 +26,7 @@ are used together are grouped into one plugin:
 | Plugin | Skills |
 | --- | --- |
 | `k12-teacher-skills` | The four K-12 skills below |
-| `emil-skills` | The 17 Emil Kowalski skills below |
+| `emil-skills` | The 20 Emil Kowalski skills below |
 | `brave-search` | The 12 Brave Search API skills below |
 
 Marketplace commands take the plugin name; the skills CLI takes the skill name
@@ -59,10 +59,13 @@ and installs any single skill from a group.
 | [`prototype`](../plugins/emil-skills/skills/prototype/SKILL.md) | Build distinct UI variants and compare them in a visual picker | Emil Kowalski; MIT |
 | [`ask-sonner`](../plugins/emil-skills/skills/ask-sonner/SKILL.md) | Install, configure, style and troubleshoot Sonner toasts | Emil Kowalski; MIT |
 | [`choreograph`](../plugins/emil-skills/skills/choreograph/SKILL.md) | Coordinate several animating elements into one intentional motion: order, overlap and what stays still | Emil Kowalski; MIT |
+| [`gestures`](../plugins/emil-skills/skills/gestures/SKILL.md) | Build drag, swipe and sheet interactions that track the finger 1:1 and stay interruptible | Emil Kowalski; MIT |
+| [`ask-emil`](../plugins/emil-skills/skills/ask-emil/SKILL.md) | Route a UI or motion situation to the right Emil Kowalski skill or workflow | Emil Kowalski; MIT |
+| [`learn-taste`](../plugins/emil-skills/skills/learn-taste/SKILL.md) | Turn a session's design corrections into durable rules in DESIGN.md, a project skill or a lint check | Emil Kowalski; MIT |
 | [`punk-cover`](../plugins/punk-cover/skills/punk-cover/SKILL.md) | Create platform-sized article, social and editorial covers or reusable prompts | AdrianPunk and contributors; personal noncommercial terms, redistribution restricted |
 | [`punk-poster-layout`](../plugins/punk-poster-layout/skills/punk-poster-layout/SKILL.md) | Choose among 32 compositions for standalone posters, flyers, key visuals or single-canvas editorial sections when structural control is explicitly requested; ordinary websites/UI, generic heroes and platform covers do not trigger it by default | Based on AdrianPunk articles; adapted and packaged by Aptinery; GPL-3.0 |
 | [`onetake`](../plugins/onetake/skills/onetake/SKILL.md) | Create continuous launch films, trailers and narrated feature demos with continuity checks | Patrick / feitangyuan; PolyForm Noncommercial 1.0.0; commercial use requires a separate license |
-| [`design-taste-frontend`](../plugins/design-taste-frontend/skills/design-taste-frontend/SKILL.md) | Build professional company websites with one page system, real product UI, vetted photographs, brand icons and real-browser consistency checks | Leonxlnx; MIT |
+| [`design-taste-frontend`](../plugins/design-taste-frontend/skills/design-taste-frontend/SKILL.md) | Build professional company websites with one page system, real product UI, vetted photographs, brand icons, copy rules and a real-browser finish gate | Leonxlnx; MIT |
 | [`landing-page-design`](../plugins/landing-page-design/skills/landing-page-design/SKILL.md) | Build high-converting landing pages with intake questions, page structure, conversion copy, SEO and a strict visual system | Elaya; MIT |
 | [`figma-designer`](../plugins/figma-designer/skills/figma-designer/SKILL.md) | Design screens, components and design systems in Figma through the Figma MCP with real tokens and a fixed visual system | Elaya; MIT; needs the Figma MCP and the official Figma skills |
 | [`answers`](../plugins/brave-search/skills/answers/SKILL.md) | Get AI-grounded answers with citations, from a single search to deep research | Brave Software; MIT; needs a Brave Search API key |
@@ -77,6 +80,8 @@ and installs any single skill from a group.
 | [`suggest`](../plugins/brave-search/skills/suggest/SKILL.md) | Autocomplete queries with fast, typo-resilient suggestions | Brave Software; MIT; needs a Brave Search API key |
 | [`videos-search`](../plugins/brave-search/skills/videos-search/SKILL.md) | Search videos with duration, view count and creator data | Brave Software; MIT; needs a Brave Search API key |
 | [`web-search`](../plugins/brave-search/skills/web-search/SKILL.md) | Search the web with ranked results, freshness filters, Goggles and pagination | Brave Software; MIT; needs a Brave Search API key |
+| [`lemo-opuscar`](../plugins/lemo-opuscar/skills/lemo-opuscar/SKILL.md) | Direct and produce short films made entirely in code in 99 curated styles or your own style | Lemomo (LemoLab) / SecondFirst Pty Ltd; MIT (code) and CC BY-NC 4.0 + film-production permission (docs) |
+| [`spritecast`](../plugins/spritecast/skills/spritecast/SKILL.md) | Generate 2D game sprites at true size and exact camera angle from 3D guides: props, standing figures, 8-direction walks, seated characters, pixel art, creatures and effects | Sunghwan Baek; MIT (bundled assets: MIT / CC0-1.0); needs OpenAI API key (and optional Tripo/Meshy key) |
 
 ## Sources and licenses
 
@@ -87,7 +92,7 @@ material retains its own licenses and attribution:
 - Emil Kowalski's design and engineering skills use MIT.
 - Brave Software's Brave Search API skills use MIT. They call the Brave Search API
   and need your own API key; the `bx` skill also needs the `bx` command-line tool.
-- Leonxlnx's `design-taste-frontend` (tasteskill 2.5.0) uses MIT. The
+- Leonxlnx's `design-taste-frontend` (tasteskill 2.5.1) uses MIT. The
   photographs it bundles (Unsplash License, CC0-1.0) and its brand, interface
   and file-type icons (CC0-1.0, MIT) keep the licenses recorded in its own
   credits JSON files; brand marks remain trademarks. Pictures and fonts fetched
@@ -98,6 +103,16 @@ material retains its own licenses and attribution:
 - OneTake uses [PolyForm Noncommercial 1.0.0](../plugins/onetake/LICENSE), with
   separate font licenses. Commercial use requires an upstream commercial license;
   the repository GPL does not apply to this imported material.
+- Lemo-Opuscar by Lemomo (LemoLab) (SecondFirst Pty Ltd) uses [MIT](../plugins/lemo-opuscar/LICENSES/MIT.txt)
+  for code (`scripts/setup.sh`) and [CC BY-NC 4.0](../plugins/lemo-opuscar/LICENSES/CC-BY-NC-4.0.txt)
+  with an additional film-production permission for docs (`SKILL.md`); see
+  [`plugins/lemo-opuscar/LICENSE`](../plugins/lemo-opuscar/LICENSE). The full
+  style library is fetched on demand from upstream; commercial use of the docs
+  beyond the film-production permission requires a separate LemoLab license.
+- Sunghwan Baek's `spritecast` uses [MIT](../plugins/spritecast/LICENSE). Its
+  bundled third-party assets retain their own terms: `three.js` (MIT), PVFX
+  Foundry (CC0-1.0), Kenney Particle Pack (CC0-1.0), Quaternius Universal
+  Animation Library 1 & 2 (CC0-1.0) and RobotExpressive (CC0-1.0).
 - The current `punk-cover` upstream uses Punk Skill v2.0.0 dual-track terms:
   free personal noncommercial use, with commercial use requiring prior written
   authorization and a paid fee. `LICENSE-PERSONAL.md` §5 prohibits distributing
@@ -110,5 +125,5 @@ Exact source commits and local adaptations are recorded in [NOTICE](../NOTICE).
 Applicable license copies are included at plugin and skill roots where a clear
 license exists. `punk-cover` has no added or inferred license and no claim of
 public redistribution permission. The Claude-only mirror under
-`.claude-plugins/emil-skills/` preserves explicit invocation semantics for three
+`.claude-plugins/emil-skills/` preserves explicit invocation semantics for five
 Emil skills; it adds no separate marketplace entry or license terms.

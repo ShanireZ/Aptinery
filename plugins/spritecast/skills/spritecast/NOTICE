@@ -1,0 +1,23 @@
+SpriteCast
+Copyright (c) 2026 Sunghwan Baek
+Copied from https://github.com/Sunghwan0112/spritecast
+upstream commit c8b46742dcaa4df0b61d95865f0775ce0222f95b (0.35.0)
+
+The imported `skills/spritecast/` tree (633 files) and Claude Code session
+hook (`hooks/hooks.json` and `hooks/keys.sh`) are verbatim from the pinned
+upstream commit and remain licensed under the MIT License (see LICENSE).
+Client manifests and this notice are added locally; upstream README files,
+`CHANGELOG.md`, `docs/`, `examples/` and `.github/` are not imported.
+
+Bundled third-party assets inside `skills/spritecast/` retain their own
+licenses and notices:
+- `scripts/vendor/three/`: three.js, MIT License (Copyright 2010-2024
+  three.js authors).
+- `effects/pvfx/`: PVFX Foundry 1.0.0 by Pixel VFX Studio, CC0 1.0 Universal
+  (see `effects/pvfx/LICENSE.txt` and `effects/pvfx/THIRD_PARTY_NOTICES.txt`).
+- `effects/smooth/`: particle textures from Kenney's Particle Pack
+  (kenney.nl), CC0 1.0 Universal (see `effects/smooth/License-Kenney.txt`).
+- `motions/quaternius/`: Universal Animation Library 1 & 2 (Standard) by
+  Quaternius, CC0 1.0 Universal (see `motions/quaternius/License.txt`).
+- `motions/robotexpressive/`: RobotExpressive by Tomas Laulhe (modified by
+  Don McCurdy), CC0 1.0 Universal (see `motions/robotexpressive/README.md`).

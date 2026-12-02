@@ -1,0 +1,25 @@
+Lemo-Opuscar by Lemomo (LemoLab)
+Copyright (c) 2026 SecondFirst Pty Ltd, trading as LemoLab
+https://github.com/lemomo-ai/lemo-opuscar
+upstream commit 439b98af08b04400f8fd8a8dd19cd773c0c96532
+
+Aptinery imports only the upstream `plugin/skills/lemo-opuscar/` files
+(`SKILL.md` and `scripts/setup.sh`) verbatim, together with the upstream
+`LICENSE` and the applicable license texts in `LICENSES/` (`MIT.txt` and
+`CC-BY-NC-4.0.txt`). Client manifests and this notice are added locally;
+the skill files themselves are unchanged.
+
+Applicable licenses (see LICENSE):
+- Code (`scripts/setup.sh`): MIT License (LICENSES/MIT.txt).
+- Docs (`SKILL.md`): Creative Commons Attribution-NonCommercial 4.0
+  International (CC BY-NC 4.0, https://creativecommons.org/licenses/by-nc/4.0/,
+  LICENSES/CC-BY-NC-4.0.txt), plus the Additional Permission for the Docs
+  recorded in LICENSE allowing film production (including commercial and
+  client films). Commercial use of the docs beyond that permission requires
+  a separate commercial license from LemoLab.
+
+The full style library (99 styles, guides, core tools and optional demo
+sources) is not bundled in this package; `scripts/setup.sh` sparse-clones it
+from upstream on first run. Any third-party material, fonts, voice tracks,
+or marks referenced by the upstream library keep their own terms.
+No GPL or commercial-doc redistribution rights are assigned by Aptinery.

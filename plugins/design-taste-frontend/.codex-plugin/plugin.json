@@ -1,7 +1,7 @@
 {
   "name": "design-taste-frontend",
-  "version": "0.8.0",
-  "description": "tasteskill 2.5.0 from Leonxlnx: a page system and art direction for professional company websites, with real product UI, vetted photographs, brand icons and real-browser consistency checks.",
+  "version": "0.9.0",
+  "description": "tasteskill 2.5.1 from Leonxlnx: a page system and art direction for professional company websites, with real product UI, vetted photographs, brand icons, copy rules and real-browser finish gate.",
   "author": {
     "name": "Leonxlnx",
     "url": "https://github.com/Leonxlnx"
@@ -20,7 +20,7 @@
   "interface": {
     "displayName": "Taste Skill",
     "shortDescription": "Art direction for pages and app screens",
-    "longDescription": "tasteskill 2.5.0 from Leonxlnx/taste-skill: one page system for professional company websites, with bundled photographs, brand icons, product UI fragments, layout and effect packs, and a real-browser consistency checker. Requires Node 22+ and Chrome, Edge or Chromium; the package bundles its photographs and icons.",
+    "longDescription": "tasteskill 2.5.1 from Leonxlnx/taste-skill: one page system for professional company websites, with bundled photographs, brand icons, product UI fragments, layout and effect packs, and a real-browser consistency checker. Requires Node 22+ and Chrome, Edge or Chromium; the package bundles its photographs and icons.",
     "developerName": "Leonxlnx",
     "category": "Design",
     "capabilities": [

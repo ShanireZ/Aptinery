@@ -1,0 +1,7 @@
+interface:
+  display_name: "Ask Emil"
+  short_description: "Route your UI or motion task to the right Emil skill"
+  default_prompt: "Use $ask-emil to pick the right skill or flow for this situation."
+
+policy:
+  allow_implicit_invocation: false

@@ -1,0 +1,22 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
+  "name": "spritecast",
+  "version": "0.9.0",
+  "description": "Generate 2D game sprites at true size and exact camera angle in your art style from 3D guides: props, standing figures, 8-direction walking characters, seated characters, pixel art, creatures and effects.",
+  "author": {
+    "name": "Sunghwan Baek",
+    "url": "https://github.com/Sunghwan0112"
+  },
+  "homepage": "https://github.com/ShanireZ/Aptinery",
+  "repository": "https://github.com/ShanireZ/Aptinery",
+  "license": "MIT",
+  "keywords": [
+    "agent-skills",
+    "gamedev",
+    "sprites",
+    "isometric",
+    "pixel-art",
+    "game-assets"
+  ],
+  "skills": "./skills/"
+}
