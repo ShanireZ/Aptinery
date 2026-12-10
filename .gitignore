@@ -5,7 +5,6 @@ __pycache__/
 /.local/
 /.scratch/
 /handoff/
-/vardata/
 /credentials/
 /node_modules/
 /.cache/
